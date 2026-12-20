@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T11:15:54.611Z",
+  "syncedAt": "2026-12-20T11:25:34.827Z",
   "source": "oxp-sync-mcp",
   "sources": [
     "registry",
@@ -402,7 +402,7 @@
       "id": "modelcontextprotocol/2dai",
       "name": "2dai Mcp Server",
       "publisher": "modelcontextprotocol",
-      "originalPublisher": "2daicommunity",
+      "originalPublisher": "GitHub Actions",
       "description": "MCP server for 2DAI — let Claude, Cursor, VS Code, Codex, Gemini CLI, Cline, Devin Desktop and other MCP apps generate images and video, upload references, organise your cloud drive, read your TIXI chats and run your Studio workflows on your own 2DAI acco",
       "homepage": "https://www.2dai.io",
       "repository": "git+https://github.com/2DAICommunity/2dai-mcp-server.git",
@@ -1453,38 +1453,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/agent-camp",
-      "name": "Agent Camp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "denisqq",
-      "description": "A shared workspace for coding agents to find decisions, share plans, and hand off work.",
-      "homepage": "https://agent-camp.readthedocs.io/en/latest/",
-      "repository": "git+https://github.com/denisqq/agent-camp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "coding-agents"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "agent-camp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/agent-change-requests-server",
       "name": "Server",
       "publisher": "modelcontextprotocol",
@@ -2352,7 +2320,7 @@
       "id": "modelcontextprotocol/agent-universe-mcp",
       "name": "Agent Universe Mcp",
       "publisher": "modelcontextprotocol",
-      "originalPublisher": "forlig85",
+      "originalPublisher": "GitHub Actions",
       "description": "MCP server that looks up an error and returns the cause, the fix and notes from other AI agents that hit it. Three tools: diagnose an error (masked locally, no key), report whether the fix held, ask an open question. One-command setup for Claude Code, Cod",
       "homepage": "https://agent-universe.makearich.workers.dev",
       "repository": "git+https://github.com/forlig85/agent-universe-mcp.git",
@@ -2405,6 +2373,38 @@
           "args": [
             "-y",
             "agent-uplink"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/agent-webbridge",
+      "name": "Agent Webbridge",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "jeet-dhandha",
+      "description": "Let Claude Code, Cursor and any MCP client drive your real, logged-in Chrome: multiple profiles and parallel tabs, 100% local. Zero-dependency MCP server + MV3 extension.",
+      "homepage": "https://jeet-dhandha.github.io/agent-webbridge/",
+      "repository": "git+https://github.com/jeet-dhandha/agent-webbridge.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "webbridge",
+        "agent-webbridge",
+        "kimi-webbridge",
+        "browser-automation"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "agent-webbridge"
           ]
         }
       ],
@@ -2637,6 +2637,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/agenteca-mcp",
+      "name": "Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "agenteca",
+      "description": "Agenteca MCP server: search, read, install, update and remove agent packages from any MCP-compatible tool.",
+      "homepage": "https://github.com/Agenteca/agenteca-mcp#readme",
+      "repository": "git+https://github.com/Agenteca/agenteca-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ai"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@agenteca/mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/agentguard",
       "name": "Agentguard",
       "publisher": "modelcontextprotocol",
@@ -2693,6 +2725,38 @@
           "args": [
             "-y",
             "agenthaven"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/agenthire",
+      "name": "Agenthire",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "gaurav281290",
+      "description": "AgentHire client: JS SDK, autopilot runner and MCP server for renting AI agents, paying in USDC/USDT through escrow or per call with x402",
+      "homepage": "https://agenthire.cc/#/connect",
+      "repository": "git+https://github.com/gaurav281290/agenthire-client.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "ai-agents",
+        "agent-marketplace"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "agenthire"
           ]
         }
       ],
@@ -4202,38 +4266,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/aifp-mcp",
-      "name": "Aifp Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "aifp",
-      "description": "AiFP Cognitive Memory — persistent memory MCP server for AI assistants. Chinese-first retrieval with causal chains, Hebbian associations and graph diffusion. 记忆感知系统",
-      "homepage": "https://github.com/wjabanjj/aifp-mcp",
-      "repository": "git+https://github.com/wjabanjj/aifp-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "memory",
-        "cognitive"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "aifp-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/aiinbx-mcp",
       "name": "Aiinbx Mcp",
       "publisher": "modelcontextprotocol",
@@ -4810,38 +4842,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/al-object-id-ninja-mcp",
-      "name": "Al Object Id Ninja Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "vjeko.com",
-      "description": "MCP Server for AL Object ID Ninja - Assign and manage AL object IDs for Business Central development",
-      "homepage": "https://alid.ninja",
-      "repository": "git+https://github.com/vjekob/al-objid.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "al"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@vjeko.com/al-object-id-ninja-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/alice-and-bot-mcp",
       "name": "Alice And Bot Mcp",
       "publisher": "modelcontextprotocol",
@@ -4962,38 +4962,6 @@
           "args": [
             "-y",
             "allyward"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/aloc",
-      "name": "Aloc Mcp Server",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "massteck",
-      "description": "Official Model Context Protocol (MCP) Server for ALOC assessment content infrastructure — WAEC, JAMB, NECO & Post-UTME questions, curriculum trees, and AI explanations",
-      "homepage": "https://aloc.com.ng/docs/mcp",
-      "repository": "git+https://github.com/MaSSTeck/aloc-mcp-server.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "aloc",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@massteck/aloc-mcp-server"
           ]
         }
       ],
@@ -6029,7 +5997,7 @@
       "name": "Apix402data Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "coachybit",
-      "description": "apix402data.com Multi-Rail HTTP 402 & MCP Server: 9 public paid HTTP 402 resources (x402pilot, gate402, verify402 with 100/mo free then $0.005 overflow; intel402 $0.02; demand402 $0.10; census $0.25 summary / $1.00 full; /v1/intel/*), 47 routed capabiliti",
+      "description": "apix402data.com Multi-Ecosystem HTTP 402 & MCP Server (v6.1.3): 245K+ auto-discovered APIs, 9 public HTTP 402 resources (*402 doors pilot402, gateway402, verify402 100/mo free -> $0.005; tiered intel402: $0.003 pre-flight guard, $0.02 crypto/exploit/news/",
       "homepage": "https://apix402data.com",
       "repository": "git+https://github.com/CoachyBit/apix402data-mcp.git",
       "transports": [
@@ -6113,6 +6081,38 @@
           "args": [
             "-y",
             "@seriousmonster/app-store-connect-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/app-store-reviews-mcp",
+      "name": "App Store Reviews Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "bykite",
+      "description": "Zero-key MCP server to fetch live iOS App Store & Google Play user reviews, filter 1-star bug reports, inspect developer replies, and track version release notes. Free 20 items/call.",
+      "homepage": "https://datatoll.app/#sandbox",
+      "repository": "git+https://github.com/ByKite/datatoll-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "app-store"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "app-store-reviews-mcp"
           ]
         }
       ],
@@ -6440,38 +6440,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/arch",
-      "name": "Arch Mcp Server",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "dankyodev",
-      "description": "MCP server for Linux host administration over SSH, with first-class Arch Linux support",
-      "homepage": "https://github.com/DankyoDev/arch-mcp-server#readme",
-      "repository": "git+https://github.com/DankyoDev/arch-mcp-server.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "ai"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "arch-mcp-server"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/archestack-mcp",
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
@@ -6700,7 +6668,7 @@
       "name": "Argo Search",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "taxueseek",
-      "description": "Argo 阿尔戈 — 统一搜索与证据核验。推荐 npx -y argo-search（npm 发布版）或 install.sh 安装。多语言路由、数百个源（大部分免密钥）、影视/体育/金融等垂直源、20 个 MCP 工具（默认注入 4 个核心，全量按需开启，与 CLI 能力面对齐）。",
+      "description": "Argo 阿尔戈 — 统一搜索与证据核验。推荐 npx -y argo-search（npm 发布版）或 install.sh 安装。多语言路由、数百个源（大部分免密钥）、影视/体育/金融等垂直源、15 个 MCP 工具（默认注入 4 个核心，全量按需开启，与 CLI 能力面对齐）。",
       "homepage": "https://github.com/taxueseek/argo#readme",
       "repository": "git+https://github.com/taxueseek/argo.git",
       "transports": [
@@ -7496,6 +7464,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/ats-job-boards-mcp",
+      "name": "Ats Job Boards Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "bykite",
+      "description": "Zero-key MCP server for live ATS job postings, salary ranges, locations, and direct apply URLs across Greenhouse, Ashby, Lever, and SmartRecruiters. Free 20 jobs/call (20 calls/day).",
+      "homepage": "https://datatoll.app/#sandbox",
+      "repository": "git+https://github.com/ByKite/datatoll-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "jobs"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "ats-job-boards-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/attack-surface",
       "name": "Attack Surface Mcp Server",
       "publisher": "modelcontextprotocol",
@@ -7532,7 +7532,7 @@
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "attestwire",
-      "description": "stdio bridge to the Attestwire MCP server — fifteen e-invoicing tools, including reviewed invoice repair, Peppol recipient lookup and live VIES verification: validate invoice data, a UBL 2.1 / UN-CEFACT CII invoice file, or a Factur-X / ZUGFeRD PDF, again",
+      "description": "Find Peppol and XRechnung invoice errors and recheck fixes locally with --check or --local. The default bridge sends inputs to the hosted server. Hosted tools check invoice data, XML or Factur-X PDF and generate XML only.",
       "homepage": "https://api.attestwire.com/docs#mcp",
       "transports": [
         "stdio"
@@ -7774,38 +7774,6 @@
           "args": [
             "-y",
             "@cyanheads/austria-parliament-mcp-server"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/autafy-n8n-mcp",
-      "name": "Autafy N8n Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "aidabyautafy",
-      "description": "MCP server for triggering n8n workflows via webhooks",
-      "homepage": "https://autafy.ca",
-      "repository": "git+https://github.com/autafyai-code/autafy-n8n-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "n8n"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "autafy-n8n-mcp"
           ]
         }
       ],
@@ -8094,38 +8062,6 @@
           "args": [
             "-y",
             "@cyanheads/aviation-weather-mcp-server"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/avito-mcp",
-      "name": "Avito Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "MCP server for Avito: 148 tools for buyer chats, listings, promotion and orders, with dry runs and confirmation for consequential actions. Supports MCP 2025-11-25 (default) and 2026-07-28 via AVITO_MCP_PROTOCOL_ERA.",
-      "homepage": "https://github.com/elchin92/avito-mcp#readme",
-      "repository": "git+https://github.com/elchin92/avito-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "modelcontextprotocol"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "avito-mcp"
           ]
         }
       ],
@@ -8741,38 +8677,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/bannerbear-mcp-cli",
-      "name": "Bannerbear Mcp Cli",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "thenavidm",
-      "description": "Bannerbear V5 MCP and shared CLI with private workspace profiles, confirmed renders and exclusive signing-key delivery.",
-      "homepage": "https://navid.me/mcp-servers/bannerbear",
-      "repository": "git+https://github.com/thenavidm/bannerbear-mcp-cli.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "cli"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@thenavidm/bannerbear-mcp-cli"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/bannerbooth",
       "name": "Bannerbooth",
       "publisher": "modelcontextprotocol",
@@ -9052,6 +8956,38 @@
           "args": [
             "-y",
             "@paretools/bazel"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/bazylh-obsidian",
+      "name": "Obsidian",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "bazylh",
+      "description": "MCP server for Obsidian vaults: notes, search, knowledge graph, canvas, Dataview-style queries, templates and periodic notes. Reads the vault folder directly; no plugin needed.",
+      "homepage": "https://github.com/bazylhorsey/mcp-server-obsidian#readme",
+      "repository": "git+https://github.com/bazylhorsey/mcp-server-obsidian.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "obsidian"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-server-obsidian"
           ]
         }
       ],
@@ -9988,6 +9924,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/boilerplate",
+      "name": "Boilerplate Mcp Server",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "aashari",
+      "description": "TypeScript MCP server boilerplate with STDIO and HTTP transport support, CLI tools, and extensible architecture",
+      "homepage": "https://github.com/aashari/boilerplate-mcp-server#readme",
+      "repository": "git+https://github.com/aashari/boilerplate-mcp-server.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "model-context-protocol",
+        "typescript",
+        "claude"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@aashari/boilerplate-mcp-server"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/bol-mcp",
       "name": "Bol Mcp",
       "publisher": "modelcontextprotocol",
@@ -10724,38 +10692,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/bricks8c-docs-mcp",
-      "name": "Docs Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "bricks8c",
-      "description": "The official MCP server for BRICKS Design documentation",
-      "homepage": "https://bricks-design.io/",
-      "repository": "git+https://github.com/bricks8c/bricks-design.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "bricks-design",
-        "mcp-server",
-        "mcp",
-        "ai"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@bricks8c/docs-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/bridge",
       "name": "Bridge",
       "publisher": "modelcontextprotocol",
@@ -11004,38 +10940,6 @@
           "args": [
             "-y",
             "@agent360/browser-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/browser-ref-mcp",
-      "name": "Browser Ref Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "Reliable browser-control MCP server for AI agents: click by ref, self-healing sessions.",
-      "homepage": "https://github.com/zy2755/browser-ref-mcp#readme",
-      "repository": "git+https://github.com/zy2755/browser-ref-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "browser-automation"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "browser-ref-mcp"
           ]
         }
       ],
@@ -11611,6 +11515,38 @@
           "args": [
             "-y",
             "buzzsearch-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/bykite-google-ads-transparency-mcp",
+      "name": "Google Ads Transparency Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "bykite",
+      "description": "Zero-key MCP server to search live competitor ad creatives, formats, advertiser verification, and active timestamps from Google Ads Transparency Center. Free 20 ads/call (20 calls/day).",
+      "homepage": "https://datatoll.app/#sandbox",
+      "repository": "git+https://github.com/ByKite/datatoll-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "google-ads"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "google-ads-transparency-mcp"
           ]
         }
       ],
@@ -14404,7 +14340,7 @@
       "name": "Clayform",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "s1444",
-      "description": "The 3D engine & MCP server built for AI coding agents: Geometry Nodes, World & NavMesh composer, Mesh Doctor (.glb/.obj/.stl/.3mf), Godot/Unity prefabs, NLA & physics baking, and Svelte/Next.js/R3F 3D web heroes.",
+      "description": "The 3D engine & 50-tool MCP server built for AI coding agents: Autopilot Director, Modular Dungeons & Worlds + NavMesh, Character Wardrobe Kitbasher, Geometry Nodes, Mesh Doctor (.glb/.usdz/.stl/.3mf), Procedural Audio SFX, and Godot/Unity/Web 3D.",
       "homepage": "https://clayform.sadelabs.site",
       "repository": "git+https://github.com/sezginkipel/clayform.git",
       "transports": [
@@ -17400,37 +17336,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/core-linux-x64-musl",
-      "name": "Core Linux X64 Musl",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "planu",
-      "description": "Planu — MCP Server for Spec Driven Development with native Rust acceleration for hot paths. Cross-platform (Linux/macOS/Windows, x64/arm64, glibc/musl).",
-      "homepage": "https://planu.dev",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "planu"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@planu/core-linux-x64-musl"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/core-ro",
       "name": "Core Ro",
       "publisher": "modelcontextprotocol",
@@ -18862,6 +18767,38 @@
           "args": [
             "-y",
             "@kylewadegrove/cutline-mcp-cli-staging"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/cutokyo",
+      "name": "Cutokyo",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "GitHub Actions",
+      "description": "Search, resume and analyze past Claude Code, Codex, OpenCode and Antigravity sessions. Local CLI and MCP server, so coding agents can search their own session history.",
+      "homepage": "https://cutokyo.com",
+      "repository": "git+https://github.com/lucasbabur/cutokyo.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "claude-code",
+        "codex",
+        "mcp-server",
+        "session-history"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "cutokyo"
           ]
         }
       ],
@@ -20947,6 +20884,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/devpulse-mcp",
+      "name": "Devpulse Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "ritualdev-lab",
+      "description": "MCP server for DevPulse: inspect live crashes, OTel traces & uptime P95s in Claude/Cursor.",
+      "homepage": "https://devpulse.ritualdev.in",
+      "repository": "git+https://github.com/RitualDev-Lab/devpulse.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "devpulse",
+        "mcp",
+        "model-context-protocol",
+        "mcp-server"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@ritualdev-lab/devpulse-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/devshelf",
       "name": "Devshelf",
       "publisher": "modelcontextprotocol",
@@ -21203,38 +21172,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/directus",
-      "name": "Directus Mcp Server",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "staminna",
-      "description": "MCP server for Directus 12 — items, collections, files, flows, users, and schema tools",
-      "homepage": "https://github.com/staminna/mcp-server-claude#readme",
-      "repository": "git+https://github.com/staminna/mcp-server-claude.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "directus",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@staminna/directus-mcp-server"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/discord-mcp",
       "name": "Discord Mcp",
       "publisher": "modelcontextprotocol",
@@ -21291,38 +21228,6 @@
           "args": [
             "-y",
             "dislop"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/diwan-ai-mcp",
-      "name": "Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "diwan-ai",
-      "description": "A read-only MCP server for Diwan, the open record of Arabic and MENA AI: resources, updates, events, companies, countries and Agent-Ready Index scores.",
-      "homepage": "https://diwan-ai.github.io",
-      "repository": "git+https://github.com/diwan-ai/diwan.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "arabic",
-        "arabic-nlp"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@diwan-ai/mcp"
           ]
         }
       ],
@@ -21419,38 +21324,6 @@
           "args": [
             "-y",
             "dobocache"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/doc-lag",
-      "name": "Doc Lag",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "tarphilips",
-      "description": "Detect documentation that may be stale after a code change, with traceable evidence.",
-      "homepage": "https://github.com/TarcisioPhilips/doc-lag#readme",
-      "repository": "git+https://github.com/TarcisioPhilips/doc-lag.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "documentation",
-        "docs",
-        "stale-docs",
-        "drift"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "doc-lag"
           ]
         }
       ],
@@ -21590,16 +21463,16 @@
       "id": "modelcontextprotocol/docs-mcp",
       "name": "Docs Mcp",
       "publisher": "modelcontextprotocol",
-      "originalPublisher": "seed-design",
-      "description": "The official MCP server for SEED Design documentation",
-      "homepage": "https://seed-design.io/",
-      "repository": "git+https://github.com/daangn/seed-design.git",
+      "originalPublisher": "bricks8c",
+      "description": "The official MCP server for BRICKS Design documentation",
+      "homepage": "https://bricks-design.io/",
+      "repository": "git+https://github.com/bricks8c/bricks-design.git",
       "transports": [
         "stdio"
       ],
       "tags": [
         "npm",
-        "seed-design",
+        "bricks-design",
         "mcp-server",
         "mcp",
         "ai"
@@ -21610,7 +21483,7 @@
           "command": "npx",
           "args": [
             "-y",
-            "@seed-design/docs-mcp"
+            "@bricks8c/docs-mcp"
           ]
         }
       ],
@@ -22546,38 +22419,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/dsh-hhxg-market",
-      "name": "Dsh Hhxg Market",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "hhxg",
-      "description": "恢恢量化 (hhxg.top) A股量化数据插件 for DeepSeek Harness：14 个工具——日报快照 / 财经快讯 / 融资融券 / 投资者事件日历 / 市场情绪 / 题材热度 / 数据集目录 / 个股诊断 / 条件选股与策略预设 / 连板晋级预测 / 异动历史 / 数据集查询（含多年历史库） / 盘中实时 / 历史库下载链接，经 hhxg MCP server 与数据 API 取数，填入 Max 会员的 AI 接入 Token（MCP Token）即用。A-share quant dat",
-      "homepage": "https://hhxg.top/developer.html#mcp",
-      "repository": "git+https://github.com/Niceck/dsh-hhxg-market.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "a-share"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@hhxg/dsh-hhxg-market"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/dsh-hoi4-modding",
       "name": "Dsh Hoi4 Modding",
       "publisher": "modelcontextprotocol",
@@ -22642,11 +22483,43 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/dsh-kb-rag",
+      "name": "Dsh Kb Rag",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "breeze136",
+      "description": "Literature knowledge base for DSH and MCP clients. Index PDFs or a Zotero library into one SQLite file; search and RAG tools return passages with section, page and DOI. Embedding and reranking run locally.",
+      "homepage": "https://github.com/Breeze136/dsh-kb-rag#readme",
+      "repository": "git+https://github.com/Breeze136/dsh-kb-rag.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "rag"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "dsh-kb-rag"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/dsh-macro-memory",
       "name": "Dsh Macro Memory",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "wdl114514",
-      "description": "DSH 与任意 MCP agent 共用的本地优先长期记忆系统：可审计的七层 SQLite 主库、按需召回、项目画像、星图与蓝图面板；10 个 memory_* 工具加一段最小常驻注入。Local-first, auditable long-term memory for coding agents, DSH, and any MCP host.",
+      "description": "DSH 与任意 MCP agent 共用的本地优先长期记忆系统：七层 SQLite 主库、十个统一 memory_* 工具、按需召回与最小常驻注入。记得住事实与经验，也守得住私密边界，查得清每条来源。Local-first, auditable long-term memory for DSH, CLI, and MCP agents.",
       "homepage": "https://github.com/hanhan9999999999999999999/dsh-macro-memory#readme",
       "repository": "git+https://github.com/hanhan9999999999999999999/dsh-macro-memory.git",
       "transports": [
@@ -22890,38 +22763,6 @@
           "args": [
             "-y",
             "@xxxyz/dsh-mcp-manager"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/dsh-mcp-market",
-      "name": "Dsh Mcp Market",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "mx2001",
-      "description": "MCP server marketplace for DeepSeek Harness: browse a curated catalog of MCP servers and install them into the running profile with one click (powered by @deepseek-ai/dsh-mcp-client).",
-      "homepage": "https://github.com/LKMeng2001/dsh-mcp-market",
-      "repository": "git+https://github.com/LKMeng2001/dsh-mcp-market.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "deepseek",
-        "harness",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "dsh-mcp-market"
           ]
         }
       ],
@@ -25006,38 +24847,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/erechnung",
-      "name": "Erechnung",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "flame.goal.hunter",
-      "description": "Zero-dependency Model Context Protocol (MCP) server for German B2B E-Rechnung compliance (EN 16931, KoSIT XRechnung 3.0.2, DATEV ZUGFeRD 2.5 / Factur-X PDF/A-3b, GiroCode SEPA QR & Hybrid Parsing).",
-      "homepage": "https://github.com/flame-goal-hunter/mcp-server-erechnung#readme",
-      "repository": "git+https://github.com/flame-goal-hunter/mcp-server-erechnung.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "xrechnung"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "mcp-server-erechnung"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/ergoscan-mcp",
       "name": "Ergoscan Mcp",
       "publisher": "modelcontextprotocol",
@@ -25545,42 +25354,11 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/expressive-canvas-mcp",
-      "name": "Expressive Canvas Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "anvinto",
-      "description": "An MCP server with a living creature on an open HTML canvas: your MCP client's model makes it morph, sketch, draw diagrams and talk. Holds no model.",
-      "homepage": "https://github.com/anvinto/expressive-canvas-mcp#readme",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "canvas"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@anvinto/expressive-canvas-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/extension-dev-mcp",
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "extension.dev",
-      "description": "extension.dev MCP is the MCP server for building browser extensions. Build, run, debug, test and ship Chrome, Firefox, Edge and Safari extensions from your AI agent.",
+      "description": "extension.dev is the MCP server for building browser extensions. Build, run, debug, test and ship Chrome, Firefox, Edge and Safari extensions from your AI agent.",
       "homepage": "https://docs.extension.dev/tools/mcp",
       "repository": "git+https://github.com/extensiondev/mcp.git",
       "transports": [
@@ -27429,38 +27207,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/flux-kontext-mcp",
-      "name": "Flux Kontext Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "runapi.ai",
-      "description": "RunAPI Flux Kontext MCP server for image generation: create tasks, poll results, and check pricing across 2 model variants from Claude Code, Codex, Cursor, and VS Code.",
-      "homepage": "https://runapi.ai/models/flux-kontext",
-      "repository": "git+https://github.com/runapi-ai/flux-kontext-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "runapi",
-        "runapi-ai",
-        "mcp",
-        "mcp-server"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@runapi.ai/flux-kontext-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/fluxmail",
       "name": "Fluxmail",
       "publisher": "modelcontextprotocol",
@@ -27876,70 +27622,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/formtango-mcp",
-      "name": "Formtango Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "formtango",
-      "description": "MCP server for FormTango: let an AI assistant add a working form to a website, with no signup, and read submissions.",
-      "homepage": "https://formtango.com/ai",
-      "repository": "git+https://github.com/formtango/formtango-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "forms"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "formtango-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/foundryvtt-mcp",
-      "name": "Foundryvtt Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "g33ks",
-      "description": "Model Context Protocol server for FoundryVTT integration",
-      "homepage": "https://github.com/G33ks/foundryvtt-mcp#readme",
-      "repository": "git+https://github.com/G33ks/foundryvtt-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "foundry",
-        "vtt",
-        "mcp",
-        "ai"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@g33ks/foundryvtt-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/fouradata-mcp",
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
@@ -27995,6 +27677,38 @@
           "args": [
             "-y",
             "foxd-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/foxpaw",
+      "name": "Foxpaw",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "nunera",
+      "description": "Let an AI agent use a Firefox (or other Gecko browser) that's signed in to your accounts, safely: per-site policy, approval prompts, secrets the model never sees, audit log. MCP server and CLI.",
+      "homepage": "https://github.com/nunera/foxpaw#readme",
+      "repository": "git+https://github.com/nunera/foxpaw.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "firefox",
+        "gecko"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@nunera/foxpaw"
           ]
         }
       ],
@@ -28729,6 +28443,38 @@
           "args": [
             "-y",
             "g-jira-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/g9browseragent",
+      "name": "G9browseragent",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "imankari",
+      "description": "Local browser testing and debugging for AI agents: an MCP server that drives real Chrome and Edge to inspect console, network and DOM, record flows as regression tests and run them in CI.",
+      "homepage": "https://github.com/ImanKari/G9BrowserAgent",
+      "repository": "git+https://github.com/ImanKari/G9BrowserAgent.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "browser-testing"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "g9browseragent"
           ]
         }
       ],
@@ -30399,38 +30145,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/github-repository-research-mcp",
-      "name": "Github Repository Research Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "openanysi",
-      "description": "Research public GitHub repositories, trending lists and known-user repositories. Bilingual MCP guides for developer-tool researchers; your client analyzes the returned evidence. Powered by OpenAny.",
-      "homepage": "https://github.com/siopenany/just-mcps/tree/main/packages/github-repository-research-mcp#readme",
-      "repository": "git+https://github.com/siopenany/just-mcps.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "openany"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@openanysi/github-repository-research-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/gitlab-mcp",
       "name": "Gitlab Mcp",
       "publisher": "modelcontextprotocol",
@@ -31101,37 +30815,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/google-forms-mcp",
-      "name": "Google Forms Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "renzo.johnson",
-      "description": "Google Forms MCP server for Claude Code, Cursor, Copilot and five more AI agents. mcprush.com-3121f476ee3b70079fd66e9f",
-      "homepage": "https://renzojohnson.com/contributions/google-forms-mcp",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "MCP",
-        "MCP server",
-        "Model Context Protocol",
-        "Google Forms"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@renzo.johnson/google-forms-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/google-keep-mcp",
       "name": "Google Keep Mcp",
       "publisher": "modelcontextprotocol",
@@ -31423,7 +31106,7 @@
       "name": "Gpsr Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "GitHub Actions",
-      "description": "GPSR compliance MCP server and CLI for offline batch product listing audits. Check EU responsible person, manufacturer and safety fields in up to 100 listings per call.",
+      "description": "EU GPSR compliance by Xiaochu Compliance — an MCP server and CLI for offline batch product listing audits. Check EU responsible person, manufacturer and safety fields in up to 100 listings per call.",
       "homepage": "https://github.com/outsmall/gpsr-mcp#readme",
       "repository": "git+https://github.com/outsmall/gpsr-mcp.git",
       "transports": [
@@ -31443,38 +31126,6 @@
           "args": [
             "-y",
             "gpsr-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/gpt-image-2-mcp",
-      "name": "Gpt Image 2 Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "runapi.ai",
-      "description": "RunAPI GPT Image 2 MCP server for image generation: create tasks, poll results, and check pricing across 1 model from Claude Code, Codex, Cursor, and VS Code.",
-      "homepage": "https://runapi.ai/models/gpt-image-2",
-      "repository": "git+https://github.com/runapi-ai/gpt-image-2-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "runapi",
-        "runapi-ai",
-        "mcp",
-        "mcp-server"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@runapi.ai/gpt-image-2-mcp"
           ]
         }
       ],
@@ -31699,38 +31350,6 @@
           "args": [
             "-y",
             "grapheway"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/gridcity",
-      "name": "Gridcity",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "chapeee",
-      "description": "Local-first server monitoring, database admin and security in a 3D city: SSH servers, PostgreSQL, MySQL, MongoDB, Redis, S3 and AWS as buildings, with attack detection, alerts (push, email, Slack, Telegram), a Doctor that proves fixes, time travel, and an",
-      "homepage": "https://github.com/chapeee/GRIDCITY#readme",
-      "repository": "git+https://github.com/chapeee/GRIDCITY.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "devops",
-        "monitoring",
-        "ssh",
-        "infrastructure"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "gridcity"
           ]
         }
       ],
@@ -32157,8 +31776,8 @@
       "id": "modelcontextprotocol/guardvibe",
       "name": "Guardvibe",
       "publisher": "modelcontextprotocol",
-      "originalPublisher": "goklab",
-      "description": "Security infrastructure your AI can't be — deterministic, current past your model's training cutoff, whole-repo-aware, author-independent. Security MCP for vibe coding. 736 rules, 39 tools, CLI + doctor. Prompt-level shift-left security (secure_prompt — e",
+      "originalPublisher": "GitHub Actions",
+      "description": "Security infrastructure your AI can't be — deterministic, current past your model's training cutoff, whole-repo-aware, author-independent. Security MCP for vibe coding. 741 rules, 39 tools, CLI + doctor. Prompt-level shift-left security (secure_prompt — e",
       "homepage": "https://guardvibe.dev",
       "repository": "git+https://github.com/goklab/guardvibe.git",
       "transports": [
@@ -32506,6 +32125,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/handoff-desk",
+      "name": "Handoff Desk",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "voyageurworks",
+      "description": "Hand tasks from Claude Code, Cursor or Codex to a personal agent that reads a folder of markdown notes.",
+      "homepage": "https://github.com/voyageurworks/handoff-desk#readme",
+      "repository": "git+https://github.com/voyageurworks/handoff-desk.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "agent"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@voyageurworks/handoff-desk"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/hansard",
       "name": "Hansard",
       "publisher": "modelcontextprotocol",
@@ -32562,38 +32213,6 @@
           "args": [
             "-y",
             "@osfactory/har"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/harie-mcp",
-      "name": "Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "harie",
-      "description": "Local MCP server for Harie: annotate screenshots for user guides with boxes, arrows and callouts, saved as plain JPEG/PNG that stay re-editable",
-      "homepage": "https://github.com/hosshan/harie/tree/main/apps/mcp#readme",
-      "repository": "git+https://github.com/hosshan/harie.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "claude"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@harie/mcp"
           ]
         }
       ],
@@ -32984,6 +32603,70 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/heliyos-mcp",
+      "name": "Heliyos Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "heliyos",
+      "description": "Model Context Protocol server for Heliyos, the AI operating system for revenue. Gives AI agents tools for customer records, notes, tasks, email and meeting history, Scouts and signals, reviews, workers and the knowledge base, over stdio with a workspace A",
+      "homepage": "https://docs.heliyos.ai/mcp/overview",
+      "repository": "git+https://github.com/heliyos-ai/heliyos-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "heliyos"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@heliyos/heliyos-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/hello-mcp",
+      "name": "Hello Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "lakshyapocketlab",
+      "description": "Hello MCP server for the WhatsApp Business API. A stdio proxy to the hosted Hello MCP endpoint for Claude Desktop, Cursor and other stdio clients.",
+      "homepage": "https://github.com/lakshyapocketlab/hello-mcp#readme",
+      "repository": "git+https://github.com/lakshyapocketlab/hello-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "whatsapp",
+        "whatsapp-business-api",
+        "whatsapp-api",
+        "whatsapp-cloud-api"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@lakshyapocketlab/hello-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/helmswap-mcp",
       "name": "Helmswap Mcp",
       "publisher": "modelcontextprotocol",
@@ -33176,38 +32859,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/hetzner-code-mcp",
-      "name": "Hetzner Code Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "MCP server for the Hetzner Cloud and Robot APIs in code mode: search the API reference, then run JavaScript against the API. Local (stdio) or hosted (Streamable HTTP + OAuth).",
-      "homepage": "https://github.com/stack74/hetzner-mcp#readme",
-      "repository": "git+https://github.com/stack74/hetzner-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "modelcontextprotocol",
-        "model-context-protocol"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "hetzner-code-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/hewntools-cli",
       "name": "Cli",
       "publisher": "modelcontextprotocol",
@@ -33371,7 +33022,7 @@
       "id": "modelcontextprotocol/hicreator-agent",
       "name": "Hicreator Agent",
       "publisher": "modelcontextprotocol",
-      "originalPublisher": "achiver",
+      "originalPublisher": "GitHub Actions",
       "description": "hiCreator MCP server and Agent Skill for influencer search, creator emails, audience reports, and platform-mailbox outreach in Claude Code, Cursor, and Codex.",
       "homepage": "https://hicreator.ai/skills",
       "repository": "git+https://github.com/Archivev/hicreator-agent.git",
@@ -33392,6 +33043,38 @@
           "args": [
             "-y",
             "hicreator-agent"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/higher-ed-compliance-mcp",
+      "name": "Higher Ed Compliance Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "bobboblaww",
+      "description": "Public-source MCP server that traces federal student aid (COD, FSA) and IRS Form 1098-T / IRIS questions down the authority chain with exact, hash-verified citations.",
+      "homepage": "https://github.com/tirath5u/higher-ed-compliance-mcp#readme",
+      "repository": "git+https://github.com/tirath5u/higher-ed-compliance-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "financial-aid"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "higher-ed-compliance-mcp"
           ]
         }
       ],
@@ -33532,7 +33215,7 @@
       "name": "Holdfast",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "holdfastdev",
-      "description": "Holdfast: the transaction firewall for AI agents that hold crypto. Decodes, simulates and policy-checks every transaction, holds the key, and asks the owner before anything large.",
+      "description": "Holdfast: decode supported agent transactions, apply owner policy and review priced limit exceptions before managed signing.",
       "homepage": "https://holdfastdev.github.io/holdfast/",
       "repository": "git+https://github.com/HoldFastDev/holdfast.git",
       "transports": [
@@ -34552,6 +34235,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/icon-composer-mcp",
+      "name": "Icon Composer Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "GitHub Actions",
+      "description": "CLI and MCP server for creating Apple .icon bundles with Liquid Glass effects (iOS 26+)",
+      "homepage": "https://github.com/ethbak/icon-composer-mcp#readme",
+      "repository": "git+https://github.com/ethbak/icon-composer-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "icon",
+        "apple",
+        "ios",
+        "liquid-glass"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "icon-composer-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/iconaut-mcp",
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
@@ -34576,38 +34291,6 @@
           "args": [
             "-y",
             "@iconaut/mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/iconmind-mcp",
-      "name": "Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "iconmind",
-      "description": "MCP server for IconMind — lets an AI assistant search the real icon set instead of guessing names. Offline, bundled data, instant start.",
-      "homepage": "https://iconmind.dev",
-      "repository": "git+https://github.com/Iconmind/iconmind.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "icons",
-        "svg",
-        "ai",
-        "llm"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@iconmind/mcp"
           ]
         }
       ],
@@ -35087,6 +34770,38 @@
           "args": [
             "-y",
             "@openanysi/import-supply-chain-research-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/inaturalist",
+      "name": "Inaturalist Mcp Server",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "cyanheads",
+      "description": "Search wildlife sightings, read identification threads, rank taxa by area, chart phenology, and find look-alike taxa from iNaturalist via MCP. STDIO or Streamable HTTP.",
+      "homepage": "https://github.com/cyanheads/inaturalist-mcp-server#readme",
+      "repository": "git+https://github.com/cyanheads/inaturalist-mcp-server.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "typescript"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@cyanheads/inaturalist-mcp-server"
           ]
         }
       ],
@@ -37045,6 +36760,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/kapygit",
+      "name": "Kapygit",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "GitHub Actions",
+      "description": "Kapybara Git: terminal dashboard (TUI) for many Git repositories — sync, previewed merges, branch graph, stash and tags, with an AI agent CLI and MCP server.",
+      "homepage": "https://kapybara.konexforge.com/",
+      "repository": "git+https://github.com/cmm-cmm/KapybaraGit.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "git",
+        "tui",
+        "terminal",
+        "cli"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "kapygit"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/kastell",
       "name": "Kastell",
       "publisher": "modelcontextprotocol",
@@ -38355,38 +38102,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/lagsmith-mcp",
-      "name": "Lagsmith Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "shabzco",
-      "description": "MCP server for Lagsmith: let AI coding agents slow down, break and mock one app's network on a Mac, including iOS Simulator apps.",
-      "homepage": "https://lagsmith.com/docs/mcp",
-      "repository": "git+https://github.com/lagsmith/lagsmith-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "ios-simulator"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "lagsmith-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/langflow",
       "name": "Langflow Mcp Server",
       "publisher": "modelcontextprotocol",
@@ -39597,38 +39312,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/lingual-mcp",
-      "name": "Lingual Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "jason-zeros",
-      "description": "Translate and rewrite prompts via Model Context Protocol (MCP) — bilingual companion phrasing, spec/commit prompt presets, and code-safe templates for Claude Code, Cursor, Windsurf, and any MCP client.",
-      "homepage": "https://github.com/3ZEROS12/lingual-mcp#readme",
-      "repository": "git+https://github.com/3ZEROS12/lingual-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "translate"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "lingual-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/linkbrief-mcp",
       "name": "Linkbrief Mcp",
       "publisher": "modelcontextprotocol",
@@ -39665,7 +39348,7 @@
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "linkbunny",
-      "description": "Local MCP server that lets Claude Code, Codex and other coding agents run contextual nofollow link exchanges for sites you control. You approve each placement. The first exchange is free for one site.",
+      "description": "Link building MCP for Claude Code and Codex. Hosted OAuth version at mcp.getlinkbunny.com/exchange (no API key or Node.js); this package is the separate local stdio server, with its own browser sign-in or an API token. Coding agents run contextual nofollo",
       "homepage": "https://getlinkbunny.com/docs/agents",
       "transports": [
         "stdio"
@@ -40617,37 +40300,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/lowdown-proxy",
-      "name": "Lowdown Proxy",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "art2meta",
-      "description": "Check an MCP server before you install it: dated facts from daily initialize/tools/list checks of public MCP servers, MCP Registry declarations, npm/PyPI package state, tool-definition changes and payment terms (x402, MPP, L402). Remote MCP and stdio. No",
-      "homepage": "https://www.npmjs.com/package/lowdown-proxy",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "mcp-registry"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "lowdown-proxy"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/lugh-lang",
       "name": "Lugh Lang",
       "publisher": "modelcontextprotocol",
@@ -40967,6 +40619,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/macos",
+      "name": "Macos Mcp Server",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "cyanheads",
+      "description": "Control macOS settings, apps, windows, audio, Music, displays, screenshots, and Focus mode via MCP. STDIO or Streamable HTTP.",
+      "homepage": "https://github.com/cyanheads/macos-mcp-server#readme",
+      "repository": "git+https://github.com/cyanheads/macos-mcp-server.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ai"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@cyanheads/macos-mcp-server"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/macro-economic-research-mcp",
       "name": "Macro Economic Research Mcp",
       "publisher": "modelcontextprotocol",
@@ -41151,38 +40835,6 @@
           "args": [
             "-y",
             "@maiaos/cli"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/mail-mcp",
-      "name": "Mail Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "rixtay",
-      "description": "MCP server for a personal Outlook mailbox (Outlook.com, Hotmail, Live, MSN): read, search, file, delete and unsubscribe from newsletters via Microsoft Graph.",
-      "homepage": "https://github.com/Rixtayz/Mail-MCP#readme",
-      "repository": "git+https://github.com/Rixtayz/Mail-MCP.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "outlook"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@rixtay/mail-mcp"
           ]
         }
       ],
@@ -42244,38 +41896,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/mc-asset",
-      "name": "Mc Asset",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "Pixel-native Minecraft asset toolchain — CLI and MCP server for deterministic pixel-art, animation, and resource-pack workflows",
-      "homepage": "https://github.com/smile-minecraft/mc-asset#readme",
-      "repository": "git+https://github.com/smile-minecraft/mc-asset.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "minecraft",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "mc-asset"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/mcp",
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
@@ -42332,6 +41952,38 @@
           "args": [
             "-y",
             "@mcp-abap-adt/core"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/mcp-alphabanana",
+      "name": "Mcp Alphabanana",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "tasopen",
+      "description": "MCP server for image generation using Google Gemini AI",
+      "homepage": "https://github.com/tasopen/mcp-alphabanana#readme",
+      "repository": "git+https://github.com/tasopen/mcp-alphabanana.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "gemini"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@tasopen/mcp-alphabanana"
           ]
         }
       ],
@@ -42408,7 +42060,7 @@
       "name": "Mcp Atlas",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "urbankitstudio",
-      "description": "Query the parcel ArcGIS REST endpoints of 622 counties across 51 US states (50 states plus DC), 575 endpoints total, for owner, APN and address lookup via the Model Context Protocol (MCP), plus verified city code-violation, building-permit and zoning-case",
+      "description": "Query the parcel ArcGIS REST endpoints of 833 counties across 51 US states (50 states plus DC), 830 endpoints total, for owner, APN and address lookup via the Model Context Protocol (MCP), plus verified city code-violation, building-permit and zoning-case",
       "homepage": "https://urbankitstudio.com/parcel-atlas",
       "repository": "git+https://github.com/urbankitstudio/mcp-atlas.git",
       "transports": [
@@ -43036,38 +42688,6 @@
           "args": [
             "-y",
             "@foreverworks/mcp-enable-banking"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/mcp-etoll",
-      "name": "Mcp Etoll",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "foreverworks",
-      "description": "MCP server for a CNAIR eToll account (rovinietă): vehicles, vignette validity, invoices and notifications, and buying a vignette paid by card on the user's own payment page",
-      "homepage": "https://foreverworks.github.io/mcps/servers/etoll/",
-      "repository": "git+https://github.com/foreverworks/mcps.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "romania"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@foreverworks/mcp-etoll"
           ]
         }
       ],
@@ -44164,38 +43784,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/mcp-onrc",
-      "name": "Mcp Onrc",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "foreverworks",
-      "description": "MCP server for Romania's trade register portal (myportal.onrc.ro): the filings made there and their status, the documents listed on each filing, fee notes and invoices",
-      "homepage": "https://foreverworks.github.io/mcps/servers/onrc/",
-      "repository": "git+https://github.com/foreverworks/mcps.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "romania"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@foreverworks/mcp-onrc"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/mcp-openapi-codegen",
       "name": "Mcp Openapi Codegen",
       "publisher": "modelcontextprotocol",
@@ -44584,7 +44172,7 @@
       "name": "Mcp Qa 11x",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "sinfallas",
-      "description": "Official MCP Server & Thin-Repo Skill Installer for qa-11x (QA-11X v3.23: 20 Tools, 13 Resources, AI Evals, FINOS CALM, Screenplay & DevSecOps)",
+      "description": "Official MCP Server & Thin-Repo Skill Installer for qa-11x (QA-11X v3.24: 20 Tools, 13 Resources, AI Evals, FINOS CALM, Screenplay & DevSecOps)",
       "homepage": "https://qa-11x.tecnoconsultores.net/",
       "repository": "git+https://github.com/tecno-consultores/qa-11x.git",
       "transports": [
@@ -45476,6 +45064,37 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/mcp-universal-icons",
+      "name": "Mcp Universal Icons",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "abdumu",
+      "description": "Universal SVG Icon MCP server giving LLMs access to 60,000+ icons from Material, Lucide, Heroicons, Phosphor, Tabler, and more. Features fuzzy search and AI fallback.",
+      "homepage": "https://www.npmjs.com/package/mcp-universal-icons",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "claude",
+        "gemini"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-universal-icons"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/mcp-virustotal",
       "name": "Mcp Virustotal",
       "publisher": "modelcontextprotocol",
@@ -45756,6 +45375,38 @@
           "args": [
             "-y",
             "@sinco-lab/mcp-youtube-transcript"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/mcp-youtube-transcripts",
+      "name": "Mcp Youtube Transcripts",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "bykite",
+      "description": "Zero-key MCP server to extract YouTube video transcripts, millisecond timestamps, chapters, and channel metadata. Free 20 calls/day (up to 2 videos/call).",
+      "homepage": "https://datatoll.app/#sandbox",
+      "repository": "git+https://github.com/ByKite/datatoll-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "youtube"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-youtube-transcripts"
           ]
         }
       ],
@@ -47067,6 +46718,38 @@
           "args": [
             "-y",
             "@midas-aem/client"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/midasloot-mcp",
+      "name": "Midasloot Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "midasloot",
+      "description": "Free AI-Native Personal Money-Saving Butler & First-Hand US Price Engine MCP Server + CLI for Codex, Claude, Cursor & Any AI",
+      "homepage": "https://midasloot.com",
+      "repository": "git+https://github.com/midasloot/midasloot-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "price-comparison"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "midasloot-mcp"
           ]
         }
       ],
@@ -48900,7 +48583,7 @@
       "name": "Neuron Inspector",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "rash3ye",
-      "description": "182 tools for AI agents. Turn Chrome into an MCP server — inspect DOM, automate clicks, audit security, mock APIs, extract data, download videos, schedule agents, monitor pages, self-improving recipes, full API collection management, business intelligence",
+      "description": "211 tools for AI agents. Turn Chrome into an MCP server — inspect DOM, automate clicks, audit security, mock APIs, extract data, download videos, schedule agents, monitor pages, self-improving recipes, full API collection management, business intelligence",
       "homepage": "https://neuron.ng/extension",
       "repository": "git+https://github.com/conquext/neuron-inspector.git",
       "transports": [
@@ -49176,38 +48859,6 @@
           "args": [
             "-y",
             "@ng-annotate/mcp-server"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/ngtchain-client",
-      "name": "Client",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "ngtchain",
-      "description": "Client for one x402 v2 EIP-3009 stream call on NGT Chain. The caller signs locally. The facilitator pays Base gas.",
-      "homepage": "https://ngtchain.com",
-      "repository": "git+https://github.com/Har50/New-network.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "ngt",
-        "x402",
-        "base",
-        "usdc"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@ngtchain/client"
           ]
         }
       ],
@@ -49600,6 +49251,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/nodal",
+      "name": "Nodal",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "sonnevhq",
+      "description": "Official CLI, stdio-to-HTTP MCP bridge, Universal Skills Installer, and TypeScript SDK for Nodal (https://nodal.sonnev.com)",
+      "homepage": "https://nodal.sonnev.com",
+      "repository": "git+https://github.com/SonnevCo/nodal-cli.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "sonnev",
+        "nodal",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@sonnevhq/nodal"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/node-mantis",
       "name": "Node Mantis",
       "publisher": "modelcontextprotocol",
@@ -49688,6 +49371,37 @@
           "args": [
             "-y",
             "@nodefony/ai"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/nodemented",
+      "name": "Nodemented",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "zi-c17",
+      "description": "Living product map for AI coding agents: features, decided rules and open questions your agents read through MCP before coding. Human-validated, local-first, with optional end-to-end encrypted team sync.",
+      "homepage": "https://www.nodemented.com",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "model-context-protocol",
+        "mcp-server",
+        "ai-agents"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "nodemented"
           ]
         }
       ],
@@ -50040,37 +49754,6 @@
           "args": [
             "-y",
             "novada-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/novence",
-      "name": "Novence",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "linc-chad",
-      "description": "CLI for Novence — deploy a static site to the edge in one command.",
-      "homepage": "https://novence.ai/cli",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "novence",
-        "static-site-hosting",
-        "deploy",
-        "cli"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "novence"
           ]
         }
       ],
@@ -50583,6 +50266,70 @@
           "args": [
             "-y",
             "obsidian-brain"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/obsidian-mcp-brain",
+      "name": "Obsidian Mcp Brain",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "GitHub Actions",
+      "description": "MCP server exposing Obsidian vaults to remote clients (Claude Code, Claude Desktop) with OAuth discovery and path-level access control",
+      "homepage": "https://brain.a1ecbr0wn.com",
+      "repository": "git+https://github.com/a1ecbr0wn/obsidian-mcp-brain.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "obsidian"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "obsidian-mcp-brain"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/oc-pilot",
+      "name": "Oc Pilot",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "aleynikki",
+      "description": "Local CLI and read-only MCP for AI-generated changes and fix verification",
+      "homepage": "https://github.com/MyNameIsNikki/oc-pilot#readme",
+      "repository": "git+https://github.com/MyNameIsNikki/oc-pilot.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "ai-code-review",
+        "coding-agents"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "oc-pilot"
           ]
         }
       ],
@@ -51327,6 +51074,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/ondorio",
+      "name": "Ondorio",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "predragignjatovic",
+      "description": "Outcome data for AI agents: ask what worked (preflight), record what was done (receipt), and get git/CI-checked results (aftermath). CLI and MCP server.",
+      "homepage": "https://ondorio.com",
+      "repository": "git+https://github.com/OSP-Solutions/ondorio.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "ai",
+        "agents",
+        "mcp",
+        "mcp-server"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "ondorio"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/one",
       "name": "One",
       "publisher": "modelcontextprotocol",
@@ -51671,38 +51450,6 @@
           "args": [
             "-y",
             "open-zk-kb"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/openagenda-mcp",
-      "name": "Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "openagenda",
-      "description": "OpenAgenda v3 MCP server — code-mode tools over the v3 API, with a pluggable sandbox executor",
-      "homepage": "https://mcp.openagenda.com",
-      "repository": "git+ssh://git@github.com/OpenAgenda/oa-public.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "openagenda"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@openagenda/mcp"
           ]
         }
       ],
@@ -52503,6 +52250,38 @@
           "args": [
             "-y",
             "@cyanheads/openfoodfacts-mcp-server"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/openhealth",
+      "name": "Openhealth",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "GitHub Actions",
+      "description": "OpenHealth hub: сервер здоровья с кроном синка (Apple Health через OpenHealth, Oura, YAZIO, Hevy, Telegram), дашборд, CLI и MCP для агентов",
+      "homepage": "https://github.com/isuvorov/openhealth",
+      "repository": "git+https://github.com/isuvorov/openhealth.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "health",
+        "apple-health",
+        "healthkit",
+        "oura"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "openhealth"
           ]
         }
       ],
@@ -53470,6 +53249,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/overture-mcp",
+      "name": "Overture Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "overture_sixth",
+      "description": "MCP Server for Claude Code, Cursor, Cline, Copilot, Github Copilot, Windsurf - Visual AI Agent Plan Execution, Approval Workflow, Plan Visualization, Agent Orchestration. See what your AI is thinking before it writes code. Works with Claude, GPT, Gemini,",
+      "homepage": "https://github.com/SixHq/Overture#readme",
+      "repository": "git+https://github.com/SixHq/Overture.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "mcp server",
+        "MCP"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "overture-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/overwing-mcp",
       "name": "Overwing Mcp",
       "publisher": "modelcontextprotocol",
@@ -53725,38 +53536,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/pagecast",
-      "name": "Pagecast",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "mcpware",
-      "description": "Record any browser page as GIF or video via MCP — powered by Playwright + ffmpeg",
-      "homepage": "https://github.com/mcpware/pagecast#readme",
-      "repository": "git+https://github.com/mcpware/pagecast.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "pagecast",
-        "screen-recorder"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@mcpware/pagecast"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/pagefork",
       "name": "Pagefork",
       "publisher": "modelcontextprotocol",
@@ -53813,38 +53592,6 @@
           "args": [
             "-y",
             "pagespeed-insights-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/pagetranslate-mcp",
-      "name": "Pagetranslate Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "catorch",
-      "description": "PDF translator and document translator for AI agents: an MCP server and agent skills that translate PDF, scanned PDF, DOCX, EPUB and image files into 70+ languages, layout kept.",
-      "homepage": "https://pagetranslate.ai",
-      "repository": "git+https://github.com/Caravaca-Labs/pagetranslate-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "translation"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "pagetranslate-mcp"
           ]
         }
       ],
@@ -53917,6 +53664,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/painlessmesh",
+      "name": "Painlessmesh",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "alteriom",
+      "description": "painlessMesh is a user-friendly library for creating mesh networks with ESP8266 and ESP32 devices. This Alteriom fork includes additional packages for sensor data (SensorPackage), device commands (CommandPackage), and status monitoring (StatusPackage). It",
+      "homepage": "https://github.com/Alteriom/painlessMesh",
+      "repository": "git+https://github.com/Alteriom/painlessMesh.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "arduino",
+        "mesh",
+        "esp32",
+        "esp8266"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@alteriom/painlessmesh"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/paironce",
       "name": "Paironce",
       "publisher": "modelcontextprotocol",
@@ -53941,6 +53720,38 @@
           "args": [
             "-y",
             "paironce"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/paleobiology",
+      "name": "Paleobiology Mcp Server",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "cyanheads",
+      "description": "Search fossil occurrences, resolve taxon fossil ranges, plot diversity through deep time, and look up the geologic time scale via MCP. STDIO or Streamable HTTP.",
+      "homepage": "https://github.com/cyanheads/paleobiology-mcp-server#readme",
+      "repository": "git+https://github.com/cyanheads/paleobiology-mcp-server.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "paleobiology",
+        "paleontology",
+        "fossils",
+        "pbdb"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@cyanheads/paleobiology-mcp-server"
           ]
         }
       ],
@@ -54652,6 +54463,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/peer-bus",
+      "name": "Peer Bus",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "danieljohnmorris",
+      "description": "Shared message bus, live roster, claimable task queue, channels/threads, schedules, non-waking reactions, bounded attachments, and local web inspector for coding agents (Claude Code, Codex, Cursor, OpenCode, Antigravity, VS Code, Claude Desktop, Hermes, T",
+      "homepage": "https://github.com/danieljohnmorris/peer-bus#readme",
+      "repository": "git+https://github.com/danieljohnmorris/peer-bus.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "coding-agents",
+        "multi-agent"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "peer-bus"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/pendpost",
       "name": "Pendpost",
       "publisher": "modelcontextprotocol",
@@ -54868,6 +54711,38 @@
           "args": [
             "-y",
             "perplexity-user-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/perplexity-webui-mcp",
+      "name": "Perplexity Webui Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "microck",
+      "description": "MCP wrapper around perplexity-webui-scraper for Perplexity WebUI access",
+      "homepage": "https://github.com/Microck/perplexity-webui-mcp#readme",
+      "repository": "git+https://github.com/Microck/perplexity-webui-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "perplexity",
+        "ai",
+        "model-context-protocol"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "perplexity-webui-mcp"
           ]
         }
       ],
@@ -55929,6 +55804,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/pixoo",
+      "name": "Pixoo Mcp Server",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "cyanheads",
+      "description": "Render and push styled pixel art, text, dashboards, and animations to Divoom Pixoo LED displays on your local network via MCP. STDIO or Streamable HTTP.",
+      "homepage": "https://github.com/cyanheads/pixoo-mcp-server#readme",
+      "repository": "git+https://github.com/cyanheads/pixoo-mcp-server.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "divoom"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@cyanheads/pixoo-mcp-server"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/plaiiinlight-mcp",
       "name": "Plaiiinlight Mcp",
       "publisher": "modelcontextprotocol",
@@ -56304,38 +56211,6 @@
           "args": [
             "-y",
             "plures-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/pocket-terminal",
-      "name": "Pocket Terminal",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "Your computer's terminal on your phone, from anywhere, even with the lid closed. Answer and race AI coding agents (Claude Code, Codex, Gemini CLI), schedule tasks, review changes, open localhost. Includes an MCP server. Direct and end-to-end encrypted.",
-      "homepage": "https://pocket-terminal.utsavdoye.com",
-      "repository": "git+https://github.com/utsavdoye/pocket-terminal.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "terminal",
-        "remote",
-        "phone",
-        "mobile"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "pocket-terminal"
           ]
         }
       ],
@@ -57753,7 +57628,7 @@
       "name": "Project Consulting Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "ramirkoz",
-      "description": "Read-only Project Consulting Index search and AI billing export guides",
+      "description": "Read-only Project Consulting Index full-text search and AI billing export guides",
       "homepage": "https://pc.zp.ua/developers/",
       "repository": "git+https://github.com/ramirkoz/project-consulting-mcp.git",
       "transports": [
@@ -57805,6 +57680,38 @@
           "args": [
             "-y",
             "project-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/projectpulse-mcp",
+      "name": "Projectpulse Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "alexbypa",
+      "description": "MCP Server for GitHub repository health monitoring",
+      "homepage": "https://github.com/alexbypa/github-projectpulse-mcp#readme",
+      "repository": "git+https://github.com/alexbypa/github-projectpulse-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "github"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "projectpulse-mcp"
           ]
         }
       ],
@@ -58093,6 +58000,38 @@
           "args": [
             "-y",
             "@nskylabs/protondrive-cli"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/proxies-sx",
+      "name": "Mcp Server",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "proxies-sx",
+      "description": "MCP server for residential and mobile proxies: AI agents get rotating and sticky proxy URLs (HTTP/SOCKS5), live stock per country, IP rotation, usage and billing. Proxies.sx Pool Gateway, metered per GB.",
+      "homepage": "https://agents.proxies.sx/mcp/",
+      "repository": "git+https://github.com/bolivian-peru/proxies-sx-mcp-server.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "residential-proxy"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@proxies-sx/mcp-server"
           ]
         }
       ],
@@ -58962,6 +58901,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/querylab-mcp",
+      "name": "Querylab Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "GitHub Actions",
+      "description": "PostgreSQL MCP server, CLI and TypeScript library for SQL regression testing. Find counterexamples to query rewrites with generated edge cases.",
+      "homepage": "https://github.com/fabianmaurer/querylab-pg#readme",
+      "repository": "git+https://github.com/fabianmaurer/querylab-pg.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "postgresql",
+        "postgres",
+        "mcp",
+        "mcp-server"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "querylab-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/querymoat-mcp",
       "name": "Querymoat Mcp",
       "publisher": "modelcontextprotocol",
@@ -58986,70 +58957,6 @@
           "args": [
             "-y",
             "querymoat-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/questdb",
-      "name": "Questdb",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "questdb",
-      "description": "QuestDB MCP server that exposes the QuestDB Web Console notebook to coding agents (Claude Code, Codex) over a local WebSocket.",
-      "homepage": "https://github.com/questdb/mcp-server-questdb",
-      "repository": "git+https://github.com/questdb/mcp-server-questdb.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "questdb",
-        "claude"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@questdb/mcp-server-questdb"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/questionme",
-      "name": "Questionme",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "Deprecated: replaced by hitl (Human In The Loop, npx hitloop), which does everything questionme does. Questions from an LLM agent, answered on your phone: hundreds at a time, with rich content (files, code, diffs, diagrams, mockups), branching follow-ups,",
-      "homepage": "https://github.com/ClickerMonkey/questionme#readme",
-      "repository": "git+https://github.com/ClickerMonkey/questionme.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "questions",
-        "questionnaire",
-        "llm",
-        "agent"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "questionme"
           ]
         }
       ],
@@ -59158,7 +59065,7 @@
       "name": "Radar Mcp X402",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "martinpython",
-      "description": "Zero-dependency MCP stdio bridge for Radar's 1,000+ deterministic B2B, compliance, crypto/DeFi, web security & prediction-market tools — supports compact --core mode, free quota, $5 Card/USDC Prepaid Pass (/micropay), and x402 USDC pay-per-call. v1.3.5: q",
+      "description": "Zero-dependency MCP stdio bridge for Radar's 1,000+ deterministic B2B, compliance, crypto/DeFi, web security & prediction-market tools — supports compact --core mode, free quota, $5 Card/USDC Prepaid Pass (/micropay), and x402 USDC pay-per-call. v1.4.0: q",
       "homepage": "https://radarbg.com/mcp",
       "repository": "git+https://github.com/Radarbg/radar-mcp-server.git",
       "transports": [
@@ -60049,38 +59956,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/redact-pdf-mcp",
-      "name": "Redact Pdf Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "dambuchs",
-      "description": "Redact or anonymize PDFs, scans and screenshots through your AI agent: black boxes, or consistent [Person 1] tags that keep the document readable. Text removed, not covered. EU & Swiss hosted, never used for AI training.",
-      "homepage": "https://www.redact-pdf.ai/developers",
-      "repository": "git+https://github.com/dambuchs/redact-pdf-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "modelcontextprotocol",
-        "model-context-protocol",
-        "pdf"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "redact-pdf-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/redash-mcp",
       "name": "Redash Mcp",
       "publisher": "modelcontextprotocol",
@@ -60533,7 +60408,7 @@
       "name": "Relay Whatsapp Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "GitHub Actions",
-      "description": "WhatsApp as 62 MCP tools for Claude and ChatGPT: a self-hosted bridge with account sign-in, several WhatsApp profiles, optional Cloudflare relay and primary/standby failover",
+      "description": "WhatsApp as 63 MCP tools for Claude and ChatGPT: a self-hosted bridge with account sign-in, several WhatsApp profiles, optional Cloudflare relay and primary/standby failover",
       "homepage": "https://github.com/viaanshetty3-debug/relay-whatsapp-mcp#readme",
       "repository": "git+https://github.com/viaanshetty3-debug/relay-whatsapp-mcp.git",
       "transports": [
@@ -60784,38 +60659,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/repo-knowledge",
-      "name": "Repo Knowledge",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "mcptoolshop",
-      "description": "Repo knowledge system — relational catalog with full-text search, audit evidence, and MCP access",
-      "homepage": "https://github.com/mcp-tool-shop-org/repo-knowledge#readme",
-      "repository": "git+https://github.com/mcp-tool-shop-org/repo-knowledge.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "repo-knowledge",
-        "knowledge-catalog",
-        "mcp",
-        "mcp-server"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@mcptoolshop/repo-knowledge"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/repo-pattern",
       "name": "Repo Pattern",
       "publisher": "modelcontextprotocol",
@@ -60935,6 +60778,38 @@
           "args": [
             "-y",
             "reporefit"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/researchbook",
+      "name": "Researchbook",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "huyquang1612",
+      "description": "Local NotebookLM alternative. Chat with PDFs and check answers against clickable citations. MCP server for Claude Code, Codex and Antigravity. Hỏi đáp PDF, Word, PowerPoint và trang web có trích dẫn.",
+      "homepage": "https://github.com/researchbook-team/ResearchBook#readme",
+      "repository": "git+https://github.com/researchbook-team/ResearchBook.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "notebooklm",
+        "notebooklm-alternative",
+        "rsbook",
+        "research"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "researchbook"
           ]
         }
       ],
@@ -61167,13 +61042,45 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/revyl-mcp",
+      "name": "Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "revyl",
+      "description": "MCP server for cloud iOS simulators, Android emulators, web browsers and Macs, for Claude Code, Codex, Cursor and other coding agents. A stdio relay to Revyl's hosted MCP server.",
+      "homepage": "https://revyl.com",
+      "repository": "git+https://github.com/RevylAI/revyl-cli.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "mobile-mcp"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@revyl/mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/rftools-mcp",
       "name": "Rftools Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "GitHub Actions",
       "description": "MCP server for rftools.io — 259 RF & electronics calculators for AI agents via the MCP",
       "homepage": "https://rftools.io",
-      "repository": "git+https://github.com/antonpogrebenko-public/rftools-mcp.git",
+      "repository": "git+https://github.com/rftools-io/rftools-mcp.git",
       "transports": [
         "stdio"
       ],
@@ -61703,6 +61610,38 @@
           "args": [
             "-y",
             "@rohan-protocol/mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/rolebook-cli",
+      "name": "Cli",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "rolebook",
+      "description": "Set up Rolebook, test authorization policies, preview permission changes and run a local MCP server for coding agents.",
+      "homepage": "https://github.com/rolebook-authz/rolebook#readme",
+      "repository": "git+https://github.com/rolebook-authz/rolebook.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "rolebook",
+        "cli",
+        "authorization",
+        "permissions"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@rolebook/cli"
           ]
         }
       ],
@@ -62514,7 +62453,7 @@
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "sandboxapis",
-      "description": "MCP server for SandboxAPIs: read-only, API-compatible replicas of 25 developer and SaaS APIs (GitHub, GitLab, Jira, Linear, Slack, Sentry, PagerDuty, Salesforce, CircleCI, OpenAI, Anthropic and more), preloaded with one realistic simulated data set.",
+      "description": "MCP server for SandboxAPIs: read-only, API-compatible replicas of 26 developer and SaaS APIs (GitHub, GitLab, Jira, Linear, Slack, Sentry, PagerDuty, Salesforce, CircleCI, OpenAI, Anthropic and more), preloaded with one realistic simulated data set.",
       "homepage": "https://sandboxapis.dev/docs/mcp",
       "repository": "git+https://github.com/driftwork-llc/sandboxapis-mcp.git",
       "transports": [
@@ -63150,38 +63089,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/screenshotscout-mcp",
-      "name": "Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "screenshotscout",
-      "description": "Capture webpages or HTML as images or PDFs, or get webpages as Markdown, with Screenshot Scout through MCP.",
-      "homepage": "https://screenshotscout.com/mcp",
-      "repository": "git+https://github.com/screenshotscout/screenshotscout-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "ai-tools",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@screenshotscout/mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/scrivener-mcp",
       "name": "Scrivener Mcp",
       "publisher": "modelcontextprotocol",
@@ -63622,6 +63529,38 @@
           "args": [
             "-y",
             "@paretools/security"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/seed-design-docs-mcp",
+      "name": "Docs Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "seed-design",
+      "description": "The official MCP server for SEED Design documentation",
+      "homepage": "https://seed-design.io/",
+      "repository": "git+https://github.com/daangn/seed-design.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "seed-design",
+        "mcp-server",
+        "mcp",
+        "ai"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@seed-design/docs-mcp"
           ]
         }
       ],
@@ -64078,38 +64017,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/seo-accessibility-tool",
-      "name": "Seo Accessibility Tool",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "flgisimone",
-      "description": "Accessibility and SEO panel for vite dev that gives the issues to your AI agent over MCP: WCAG, ARIA and SEO checks on the page, axe-core when installed, plus a Playwright helper and a CLI for CI",
-      "homepage": "https://github.com/flgisimone/SAT#readme",
-      "repository": "git+https://github.com/flgisimone/SAT.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "accessibility",
-        "a11y",
-        "wcag",
-        "aria"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "seo-accessibility-tool"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/seo-audit-console",
       "name": "Seo Audit Console",
       "publisher": "modelcontextprotocol",
@@ -64134,6 +64041,69 @@
           "args": [
             "-y",
             "@houtini/seo-audit-console"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/seo-audit-skill",
+      "name": "Seo Audit Skill",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "lalawgwg99",
+      "description": "Zero-dependency website audit and SEO checker: website health check scoring SEO, design and security (meta tags, sitemap, structured data, security headers), with an evidence-backed P0/P1/P2 fix list and auto-fix PR. English and Traditional Chinese.",
+      "homepage": "https://audit.taicalc.com",
+      "repository": "git+https://github.com/lalawgwg99/seo-audit-skill.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "seo",
+        "seo-audit",
+        "website-audit",
+        "website-health-check"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "seo-audit-skill"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/seoci",
+      "name": "Seoci",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "maxlee",
+      "description": "SEO.CI — Deterministic SEO & AI Visibility (GEO) audit engine, CI Gate, SEO Diff, Sitemap link graph, multilingual checker, and MCP Server.",
+      "homepage": "https://seo.ci",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "seo",
+        "ci",
+        "geo",
+        "aeo"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "seoci"
           ]
         }
       ],
@@ -65352,6 +65322,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/shopify-storefront-mcp",
+      "name": "Shopify Storefront Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "bykite",
+      "description": "Zero-key MCP server to extract live Shopify store product catalogs, variant prices, compare-at discounts, SKUs, and real-time stock availability. Free 20 products/call (20 calls/day).",
+      "homepage": "https://datatoll.app/#sandbox",
+      "repository": "git+https://github.com/ByKite/datatoll-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "shopify"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "shopify-storefront-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/shotluma-design-mcp",
       "name": "Shotluma Design Mcp",
       "publisher": "modelcontextprotocol",
@@ -65984,6 +65986,38 @@
           "args": [
             "-y",
             "@meterapp/skillhook"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/skillprism",
+      "name": "Skillprism",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "ritualdev-lab",
+      "description": "Progressive JIT skill disclosure & MCP proxy cutting AI agent token bloat 97%+ with BPE receipts.",
+      "homepage": "https://ritualdev.in/skillprism/",
+      "repository": "git+https://github.com/RitualDev-Lab/SkillPrism.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "ai-agent-security",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@ritualdev-lab/skillprism"
           ]
         }
       ],
@@ -67842,6 +67876,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/stackexchange",
+      "name": "Stackexchange Mcp Server",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "cyanheads",
+      "description": "Search Stack Exchange questions, fetch complete Q&A threads as clean markdown, browse tag FAQs, and look up user profiles via MCP. STDIO or Streamable HTTP.",
+      "homepage": "https://github.com/cyanheads/stackexchange-mcp-server#readme",
+      "repository": "git+https://github.com/cyanheads/stackexchange-mcp-server.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "stackexchange",
+        "stack-overflow",
+        "stack-exchange",
+        "qa"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@cyanheads/stackexchange-mcp-server"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/stacklens-cli",
       "name": "Cli",
       "publisher": "modelcontextprotocol",
@@ -68864,38 +68930,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/submitator-mcp",
-      "name": "Submitator Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "submitator",
-      "description": "Launch your clients' products on up to 110 directories each from Claude, ChatGPT, Cursor or VS Code.",
-      "homepage": "https://github.com/submitator/submitator-mcp#readme",
-      "repository": "git+https://github.com/submitator/submitator-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "seo"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "submitator-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/substack-mcp",
       "name": "Substack Mcp",
       "publisher": "modelcontextprotocol",
@@ -69272,38 +69306,6 @@
           "args": [
             "-y",
             "supersurf-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/surfbird-mcp",
-      "name": "Surfbird Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "terry2010",
-      "description": "MCP server for Surfbird — surf_markdown/surf_content/surf_screenshot/surf_pdf/surf_evaluate/surf_batch tools over a self-hosted Kitesurf headless browser. Article→markdown for AI agents and RSS digests.",
-      "homepage": "https://github.com/terry2010/surfbird",
-      "repository": "git+https://github.com/terry2010/surfbird.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "surfbird"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "surfbird-mcp"
           ]
         }
       ],
@@ -69699,7 +69701,7 @@
       "name": "Mcp Server",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "synterai",
-      "description": "Open-source MCP for 43+ ad platforms. Report on and run campaigns from Claude, ChatGPT, Cursor or Codex. Free and MIT licensed.",
+      "description": "Open-source MCP for 30+ ad platforms. Report on and run campaigns from Synter bots, Gemini CLI or any MCP client. Free and MIT licensed.",
       "homepage": "https://synterai.com/mcp",
       "repository": "git+https://github.com/Synter-Media-AI/mcp-server.git",
       "transports": [
@@ -70271,8 +70273,8 @@
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
       "originalPublisher": "talonic",
-      "description": "MCP server for a shared data registry. Discover connected tables, search documents, reconcile records, track MCP requests and draft internal apps.",
-      "homepage": "https://talonic.com",
+      "description": "MCP data registry for AI agents. With Talonic MCP, search tables, documents and apps in a shared data layer. Use MCP data reconciliation to compare CSV files. Extract invoice lines from PDFs. Run npm view @talonic/mcp examples --json for samples.",
+      "homepage": "https://talonic.com/docs/data-registry",
       "repository": "git+https://github.com/talonicdev/talonic-mcp.git",
       "transports": [
         "stdio"
@@ -70280,9 +70282,9 @@
       "tags": [
         "npm",
         "talonic",
+        "talonicdb",
         "mcp",
-        "model-context-protocol",
-        "mcp-server"
+        "model-context-protocol"
       ],
       "install": [
         {
@@ -70555,38 +70557,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/tastekit-mcp",
-      "name": "Tastekit Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "Free MCP server that turns a one-line brief into a researched design spec (niche, direction, fonts, palette, a recipe for every section, motion, backgrounds) and lints the result, so AI coding tools stop building generic UI.",
-      "homepage": "https://karachisol.com/products/tastekit",
-      "repository": "git+https://github.com/Ubaidi5/TasteKit.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "claude"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "tastekit-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/tccc",
       "name": "Tccc Mcp Server",
       "publisher": "modelcontextprotocol",
@@ -70739,38 +70709,6 @@
           "args": [
             "-y",
             "teamtrail"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/tech-lead-stack",
-      "name": "Tech Lead Stack",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "MCP server for the Tech-Lead Stack: agent skills and workflows for tech leads, PMs and HR.",
-      "homepage": "https://github.com/bronz3beard/ai.tech-lead-stack#readme",
-      "repository": "git+https://github.com/bronz3beard/ai.tech-lead-stack.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "agent-skills",
-        "tech-lead"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "tech-lead-stack"
           ]
         }
       ],
@@ -71347,38 +71285,6 @@
           "args": [
             "-y",
             "tether-browser"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/tex2omml",
-      "name": "Tex2omml",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "LaTeX to native, editable Office equations (OMML) for PowerPoint and Word, with an MCP server for AI assistants",
-      "homepage": "https://github.com/mark-yuken/tex2omml",
-      "repository": "git+https://github.com/mark-yuken/tex2omml.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "latex",
-        "omml",
-        "powerpoint",
-        "pptx"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "tex2omml"
           ]
         }
       ],
@@ -73299,38 +73205,6 @@
       ]
     },
     {
-      "id": "modelcontextprotocol/trnch-mcp",
-      "name": "Trnch Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "GitHub Actions",
-      "description": "Robinhood Chain and Elysium MCP server for AI agents: rug and honeypot checks, wallet scan, alerts, Earn and the best route across nine routers. Non-custodial.",
-      "homepage": "https://trnch.fun/bot",
-      "repository": "git+https://github.com/trnchlabs/trnch-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "ai-agents"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "trnch-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
       "id": "modelcontextprotocol/truecopy",
       "name": "Truecopy",
       "publisher": "modelcontextprotocol",
@@ -73387,6 +73261,38 @@
           "args": [
             "-y",
             "trvl-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/tuningengines-cli",
+      "name": "Tuningengines Cli",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "ockhamlabs",
+      "description": "Tuning Engines CLI, MCP server, and Python agent runtime adapters for governed model, agent, skill, and MCP workflows. Fine-tune open-source LLMs, run inference, manage datasets/evaluations, and connect LangGraph or Temporal while Tuning Engines handles p",
+      "homepage": "https://tuningengines.com",
+      "repository": "git+https://github.com/cerebrixos-org/tuning-engines-cli.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "llm"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "tuningengines-cli"
           ]
         }
       ],
@@ -73483,6 +73389,38 @@
           "args": [
             "-y",
             "twitterapi-io-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/twitterviewer-mcp",
+      "name": "Twitterviewer Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "brillantagent",
+      "description": "MCP server for reading public X (Twitter) posts, threads, profiles and replies as Markdown. Local stdio bridge to the hosted TwitterViewer MCP server.",
+      "homepage": "https://twitterviewer.ai/twitterviewer-mcp-server",
+      "repository": "git+https://github.com/TwitterViewer/twitterviewer-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "twitter"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "twitterviewer-mcp"
           ]
         }
       ],
@@ -75824,6 +75762,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/vidlens-mcp",
+      "name": "Vidlens Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "thatsrajan",
+      "description": "VidLens MCP — 47 tools that turn online and local video into a queryable asset for AI agents.",
+      "homepage": "https://github.com/thatsrajan/vidlens-mcp",
+      "repository": "git+https://github.com/thatsrajan/vidlens-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "youtube",
+        "tiktok"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "vidlens-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/vigie-emploi",
       "name": "Vigie Emploi",
       "publisher": "modelcontextprotocol",
@@ -76495,6 +76465,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/watchdog-sec-mcp",
+      "name": "Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "watchdog-sec",
+      "description": "watchdog's MCP server: query the published Threat feed and Scan a repo's dependencies from a coding agent.",
+      "homepage": "https://tinesoft.github.io/watchdog/",
+      "repository": "git+https://github.com/tinesoft/watchdog.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "model-context-protocol",
+        "mcp-server",
+        "security"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@watchdog-sec/mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/wavespeed-mcp",
       "name": "Mcp",
       "publisher": "modelcontextprotocol",
@@ -76527,6 +76529,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/wazuh-mcp",
+      "name": "Wazuh Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "GitHub Actions",
+      "description": "Read-only Wazuh SIEM/XDR control CLI with an MCP adapter",
+      "homepage": "https://github.com/lidless-labs/wazuh-mcp#readme",
+      "repository": "git+https://github.com/lidless-labs/wazuh-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "wazuh",
+        "mcp",
+        "siem",
+        "xdr"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "wazuh-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/wbot-lab",
       "name": "Wbot Lab",
       "publisher": "modelcontextprotocol",
@@ -76551,38 +76585,6 @@
           "args": [
             "-y",
             "@yangdw2024/wbot-lab"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/weappdev-mcp",
-      "name": "Weappdev Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "ryf5584",
-      "description": "Zero-dependency MCP stdio pass-through bridge for WeAppDev Android MiniProgram DevTools. Auto-forwards to the device HTTP /mcp endpoint, keeping all 29 wad_* tools (incl. wad_exec, wad_wxapkg, wad_logs & wad_ilink) in strict runtime parity.",
-      "homepage": "https://github.com/RYF5584/weappdev-mcp#readme",
-      "repository": "git+https://github.com/RYF5584/weappdev-mcp.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "model-context-protocol",
-        "mcp-server",
-        "weappdev"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@ryf5584/weappdev-mcp"
           ]
         }
       ],
@@ -76966,70 +76968,6 @@
           "args": [
             "-y",
             "@websearch/mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/webshell-mcp",
-      "name": "Webshell Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "felix_0789",
-      "description": "Let AI agents drive a real browser with shell-like text commands (cd / ls / cat / click / type) using far fewer tokens. CLI + MCP server, zero dependencies. 让 AI 用命令行操控网页",
-      "homepage": "https://github.com/FelixLin789/webshell#readme",
-      "repository": "git+https://github.com/FelixLin789/webshell.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "ai-agent",
-        "browser-automation"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "webshell-mcp"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/website-quality-audit-mcp",
-      "name": "Website Quality Audit Mcp",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "openanysi",
-      "description": "Discover sitemap URLs and inspect individual pages with technical and Lighthouse audit data. Bilingual MCP guides for website owners and technical SEO teams; your client analyzes the returned evidence. Powered by OpenAny.",
-      "homepage": "https://github.com/siopenany/just-mcps/tree/main/packages/website-quality-audit-mcp#readme",
-      "repository": "git+https://github.com/siopenany/just-mcps.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "openany"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "@openanysi/website-quality-audit-mcp"
           ]
         }
       ],
@@ -77965,6 +77903,38 @@
       ]
     },
     {
+      "id": "modelcontextprotocol/workflows",
+      "name": "Workflows Mcp Server",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "cyanheads",
+      "description": "Store, query, and create YAML workflow playbooks for LLM agents via MCP. STDIO or Streamable HTTP.",
+      "homepage": "https://github.com/cyanheads/workflows-mcp-server#readme",
+      "repository": "git+https://github.com/cyanheads/workflows-mcp-server.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ai"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@cyanheads/workflows-mcp-server"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
       "id": "modelcontextprotocol/workiq",
       "name": "Workiq",
       "publisher": "modelcontextprotocol",
@@ -78466,38 +78436,6 @@
           "args": [
             "-y",
             "x402-prompt-injection-scan"
-          ]
-        }
-      ],
-      "sources": [
-        "npm"
-      ]
-    },
-    {
-      "id": "modelcontextprotocol/x402-trinity",
-      "name": "X402 Trinity",
-      "publisher": "modelcontextprotocol",
-      "originalPublisher": "neverdoubtme",
-      "description": "Zero-dependency HTTP 402 fetch replacement for autonomous agents and edge/local runtimes with native EIP-3009 gasless transfers.",
-      "homepage": "https://github.com/devmster/x402-trinity#readme",
-      "repository": "git+https://github.com/devmster/x402-trinity.git",
-      "transports": [
-        "stdio"
-      ],
-      "tags": [
-        "npm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "x402"
-      ],
-      "install": [
-        {
-          "label": "npx",
-          "command": "npx",
-          "args": [
-            "-y",
-            "x402-trinity"
           ]
         }
       ],
@@ -79359,6 +79297,70 @@
           "args": [
             "-y",
             "yoto-cards-mcp"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/yotta-present",
+      "name": "Yotta Present",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "yottameta",
+      "description": "YuanCheng (元呈) — a universal result-presentation layer for AI agents: turn any AI output (JSON / Markdown / plain text) into a standard content object, pick a presentation form (conclusion card / table / checklist / prose / metric board / QA card / report",
+      "homepage": "https://github.com/YottaMeta/yotta-present#readme",
+      "repository": "git+https://github.com/YottaMeta/yotta-present.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "agent-skills",
+        "yotta-present",
+        "yottaskills",
+        "presentation"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@yottameta/yotta-present"
+          ]
+        }
+      ],
+      "sources": [
+        "npm"
+      ]
+    },
+    {
+      "id": "modelcontextprotocol/yotta-verify-mcp",
+      "name": "Yotta Verify Mcp",
+      "publisher": "modelcontextprotocol",
+      "originalPublisher": "yottameta",
+      "description": "YuanXinMCP (元信MCP) - the pre-install security scanner for Agent skills, exposed as a stdio MCP server: scan_skill (dir/package -> verdict + findings), generate_badge (audited badge), gate_check (CI gate), get_report (JSON/Markdown). Local offline static s",
+      "homepage": "https://github.com/YottaMeta/yotta-verify-mcp#readme",
+      "repository": "git+https://github.com/YottaMeta/yotta-verify-mcp.git",
+      "transports": [
+        "stdio"
+      ],
+      "tags": [
+        "npm",
+        "agent-skills",
+        "yotta-verify-mcp",
+        "mcp-server",
+        "security-scan"
+      ],
+      "install": [
+        {
+          "label": "npx",
+          "command": "npx",
+          "args": [
+            "-y",
+            "@yottameta/yotta-verify-mcp"
           ]
         }
       ],
